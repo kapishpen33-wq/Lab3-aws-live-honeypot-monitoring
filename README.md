@@ -38,4 +38,8 @@ The objective of this lab is to build a vulnerable live server in the cloud (Hon
 ## Results
 *Successfully captured live, automated attack traffic, routed the network telemetry through CloudWatch, and triggered a real-time SNS email alert confirming the detection pipeline is fully operational.*
 
-[INSERT YOUR AWS SNS EMAIL SCREENSHOT HERE]
+<img width="1440" height="900" alt="Screenshot 2026-02-26 at 6 43 36 PM" src="https://github.com/user-attachments/assets/a3a13e9d-038a-4ff8-a95f-e7e6d4e09dc9" />
+
+<img width="1440" height="900" alt="Screenshot 2026-02-26 at 6 43 59 PM" src="https://github.com/user-attachments/assets/7a3e6552-41db-40de-8105-ef76fc51bab2" />
+
+
